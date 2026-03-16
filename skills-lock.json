@@ -1,10 +1,10 @@
 {
   "version": 1,
   "skills": {
-    "vitepress": {
-      "source": "antfu/skills",
+    "draw-io": {
+      "source": "davila7/claude-code-templates",
       "sourceType": "github",
-      "computedHash": "a8aa9c4c23b88c5f6ff59159d8dd0678c8c87ae28bab19b4e84fa399022ce5ce"
+      "computedHash": "f7318f5fd5207c3386eea323fe83398a6f126bb662b373e168566dc39470cb01"
     }
   }
 }
