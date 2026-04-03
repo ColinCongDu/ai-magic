@@ -1,11 +1,11 @@
 {
     "name": "ai",
     "version": "1.0.0",
-    "type": "module",
     "scripts": {
-        "dev": "vitepress dev",
-        "build": "vitepress build",
-        "preview": "vitepress preview"
+        "docs:dev": "vitepress dev",
+        "docs:build": "vitepress build",
+        "docs:preview": "vitepress preview",
+        "deploy": "node ./scripts/deploy.js"
     },
     "keywords": [],
     "author": "",
