@@ -1,1 +1,0 @@
-import{_ as a,o as t,c as r,ae as o}from"./chunks/framework.BejhJvuo.js";const h=JSON.parse('{"title":"MCP","description":"","frontmatter":{},"headers":[],"relativePath":"guide/MCP.md","filePath":"guide/MCP.md"}'),c={name:"guide/MCP.md"};function n(i,e,d,l,s,p){return t(),r("div",null,[...e[0]||(e[0]=[o("",4)])])}const P=a(c,[["render",n]]);export{h as __pageData,P as default};
