@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as r}from"./chunks/framework.BejhJvuo.js";const _=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"guide/prompt.md","filePath":"guide/prompt.md"}'),o={name:"guide/prompt.md"};function a(p,s,c,n,d,i){return t(),r("div")}const f=e(o,[["render",a]]);export{_ as __pageData,f as default};
