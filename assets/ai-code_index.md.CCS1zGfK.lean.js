@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as a}from"./chunks/framework.BqCMIsmB.js";const m=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"ai-code/index.md","filePath":"ai-code/index.md","lastUpdated":1773622717000}'),o={name:"ai-code/index.md"};function d(n,c,r,i,s,p){return t(),a("div")}const f=e(o,[["render",d]]);export{m as __pageData,f as default};

@@ -1,0 +1,1 @@
+import{_ as t,o as e,c as a}from"./chunks/framework.BqCMIsmB.js";const _=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"guide/prompt.md","filePath":"guide/prompt.md","lastUpdated":1773622717000}'),r={name:"guide/prompt.md"};function o(p,s,c,d,n,i){return e(),a("div")}const f=t(r,[["render",o]]);export{_ as __pageData,f as default};

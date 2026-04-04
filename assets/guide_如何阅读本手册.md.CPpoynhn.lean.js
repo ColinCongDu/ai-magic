@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as a}from"./chunks/framework.BqCMIsmB.js";const l=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"guide/如何阅读本手册.md","filePath":"guide/如何阅读本手册.md","lastUpdated":null}'),r={name:"guide/如何阅读本手册.md"};function _(o,s,n,c,d,i){return t(),a("div")}const m=e(r,[["render",_]]);export{l as __pageData,m as default};
