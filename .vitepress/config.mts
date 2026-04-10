@@ -4,18 +4,38 @@ import mathjax3 from 'markdown-it-mathjax3';
 export default defineConfig({
     title: `Colin Du's Ai Magic`,
     description: '这是一个使用 VitePress 构建的网站',
-    base: "/mrdu/",
+    base: "/ai-magic/",
     srcDir: './docs',
     themeConfig: {
-        nav: nav(),
+        nav: [
+            ...nav(),
+            {
+                text: '主站',
+                link: "https://ducolin.github.io/mrdu/" 
+            }
+        ],
         sidebar: {
             '/guide/': sidebarGuide(),
             '/ai-code/': sidebarAiCode()
         },
         outline: {
-            level: [2, 3],
+            level: [2, 4],
             label: '内容导航'
-        }
+        },
+        socialLinks: [
+            { icon: "github", link: "https://github.com/DuColin/ai-magic" },
+        ],
+        lastUpdated: {
+            text: "最后更新于",
+            formatOptions: {
+                dateStyle: "short",
+                timeStyle: "medium",
+            },
+        },
+        footer: {
+            message: "基于 MIT 许可发布",
+            copyright: `版权所有 © 2019-${new Date().getFullYear()} 杜聪聪`,
+        },
     },
     markdown: {
         config: (md) => {
@@ -27,7 +47,7 @@ export default defineConfig({
 function nav(): DefaultTheme.NavItem[] {
     return [
         {
-            text: '深度指南',
+            text: '入门指南',
             link: '/guide/LLM',
         },
         {

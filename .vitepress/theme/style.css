@@ -2,6 +2,9 @@
     --vt-c-yellow: #ffc517;
     --vt-c-indigo: #213547;
 
+    --vt-c-text-light-3: rgba(60, 60, 60, .33);
+
+
     --vp-c-text-1: var(--vt-c-indigo);
 
     /* 修改容器样式 */
@@ -11,11 +14,16 @@
     --vp-custom-block-warning-border: var(--vt-c-yellow);
 }
 
+html, body {
+    /* 防止由于图片/代码块/伪元素尺寸超出导致的页面级横向滚动条 */
+    overflow-x: hidden;
+}
+
 body {
     font-family: Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif!important;
 }
 
-/* 导航栏样式 */
+/************** 导航栏样式 *************/
 .VPNavBarMenuLink {
     font-size: 13px !important;
 }
@@ -29,13 +37,13 @@ body {
     font-size: 13px !important;
 }
 
-/* 页面导航样式 */
+/*************** 页面导航样式 ***************/
 .outline-link {
     font-size: 13px !important;
     line-height: 28px;
 }
 
-/* 文档样式 */
+/**************** 文档样式 ******************/
 .vp-doc a {
     text-decoration: none!important;
 }
@@ -44,7 +52,12 @@ body {
     margin: 0px auto;
 }
 
-/* 提示 */
+/******* 无序列表样式 ********/
+.vp-doc ul li::marker {
+    color:  var(--vt-c-text-light-3);
+}
+
+/********* 提示样式 *********/
 .vp-doc .custom-block {
     position: relative;
     padding: 20px 24px 4px 42px;
@@ -68,10 +81,46 @@ body {
 }
 
 
-/** 图片缩放样式 **/
+/************ 图片缩放样式 **************/
 .medium-zoom-overlay {
     z-index: 40;
 }
 .medium-zoom-image--opened {
     z-index: 50;
+}
+
+/************ 首页 Hero 美化 **************/
+.VPHome .VPHero {
+    position: relative;
+    overflow: hidden;
+}
+
+.VPHome .VPHero::before {
+    content: "";
+    position: absolute;
+    inset: -24px 0;
+    background: radial-gradient(60% 50% at 20% 30%, rgba(7, 193, 96, 0.14), transparent 70%),
+                radial-gradient(45% 35% at 80% 20%, rgba(59, 130, 246, 0.12), transparent 70%);
+    pointer-events: none;
+    z-index: -1;
+    border-radius: 20px;
+}
+
+.VPHome .VPHero .actions .action {
+    transition: all .22s ease;
+    border-radius: 12px;
+}
+
+.VPHome .VPHero .actions .action:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(16, 24, 40, .14);
+}
+
+.VPHome .VPHero .actions .action.brand {
+    background: linear-gradient(135deg, #07c160 0%, #08a552 100%);
+    border: none;
+}
+
+.VPHome .VPHero .actions .action.alt {
+    border-color: rgba(31, 41, 55, .18);
 }
